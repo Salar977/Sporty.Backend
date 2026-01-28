@@ -1,0 +1,75 @@
+## Build artifacts
+bin/
+obj/
+out/
+
+## Rider / IntelliJ
+.idea/
+*.sln.iml
+
+## User-specific files
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+## Logs
+*.log
+
+## Visual Studio cache (Rider sometimes interacts with these)
+.vs/
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+## DotNet tools
+.dotnet/
+
+## Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+## Azure
+PublishProfiles/
+*.pubxml
+*.publishsettings
+
+## Entity Framework
+Migrations/
+
+## Temporary files
+*.tmp
+*.temp
+*.bak
+
+## OS-specific
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+## Rider plugin caches
+.idea/.idea.*
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/dictionaries
+.idea/**/shelf
+
+## JetBrains caches
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/gradle.xml
+.idea/**/libraries
